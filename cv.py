@@ -62,7 +62,6 @@ cv.write("Espagnol: débutant")
 
 with cv.sidebar:
      
-     cv.image("Photo.JPEG")
      cv.title("ALASSANE BARRY")
      
      cv.write("Hydrologue et technicien supérieur en Geomatique")
